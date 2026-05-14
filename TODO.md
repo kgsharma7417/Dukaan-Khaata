@@ -1,0 +1,6 @@
+- [ ] Update AuthGate.jsx to pass firebase user to AppRouter
+- [ ] Update AppRouter.jsx to pass uid to GirviLedger
+- [ ] Update GirviLedger.jsx to load/save data using uid-aware cloudLoad/cloudSave
+- [ ] Update girviStorage.js: change Firestore doc from ledger/data to ledger/{uid}
+- [ ] Migrate existing shared data (optional): copy ledger/data items into each user doc (manual step / script)
+- [ ] Run app and verify: login with two users shows different datasets
